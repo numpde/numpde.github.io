@@ -4,6 +4,33 @@
     <loc>https://numpde.github.io/</loc>
   </url>
   <url>
+    <loc>https://numpde.github.io/als1/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210302-R1/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210307-R2/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210325-R2_human/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210325-VLMC_Traj/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210416-FB12_Traj/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210429-VLMC4_Traj/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20210502-FibroAct/main.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/als1/code/work/20220411-TamApoe/main.html</loc>
+  </url>
+  <url>
     <loc>https://numpde.github.io/best-practices/</loc>
   </url>
   <url>
@@ -11,6 +38,12 @@
   </url>
   <url>
     <loc>https://numpde.github.io/best-practices/frustrations.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/bolt-spec-v0-pages/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/bolt-spec-v1/</loc>
   </url>
   <url>
     <loc>https://numpde.github.io/chemrxiv-data/</loc>
@@ -1204,6 +1237,15 @@
     <loc>https://numpde.github.io/dapp32/use/pay-to-play/</loc>
   </url>
   <url>
+    <loc>https://numpde.github.io/errata/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/errata/characterization/tex/errata_list.pdf</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/errata/thesis/tex/errata_theorem_5_2_18_structured.pdf</loc>
+  </url>
+  <url>
     <loc>https://numpde.github.io/grimace-py/</loc>
   </url>
   <url>
@@ -1264,6 +1306,15 @@
     <loc>https://numpde.github.io/grimace-py/timings.html</loc>
   </url>
   <url>
+    <loc>https://numpde.github.io/ibiocomp/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/ibiocomp/report/15sticks.pdf</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/ipfs-for-text/</loc>
+  </url>
+  <url>
     <loc>https://numpde.github.io/kemukle/do_random.html</loc>
   </url>
   <url>
@@ -1274,6 +1325,159 @@
   </url>
   <url>
     <loc>https://numpde.github.io/llm-systemd-benchmarks/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211110-182842/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211110-182842/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211110-182842/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211110-182842/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211110-182842/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211117-225510/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211117-225510/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211117-225510/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211117-225510/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211117-225510/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211118-120649/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211118-120649/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211118-120649/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211118-120649/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211118-120649/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211121-124149/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211121-124149/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211121-124149/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211121-124149/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20211121-124149/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220131-165729/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220131-165729/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220131-165729/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220131-165729/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220131-165729/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220209-143110/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220209-143110/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220209-143110/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220209-143110/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220209-143110/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220225-075632/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220225-075632/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220225-075632/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220225-075632/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220225-075632/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220312-123444/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220312-123444/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220312-123444/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220312-123444/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220312-123444/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220508-082816/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220508-082816/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220508-082816/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220508-082816/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/checkpoint/20220508-082816/scenarios/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/model.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/python/plot/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/code/20211018-Appli/python/plot_ss/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/nct1/tex/main.pdf</loc>
   </url>
   <url>
     <loc>https://numpde.github.io/nmr-to-structure-lite/</loc>
@@ -1399,7 +1603,25 @@
     <loc>https://numpde.github.io/numpde/</loc>
   </url>
   <url>
+    <loc>https://numpde.github.io/optimum/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/optimum/code/work/20210616-OPT1/c_grid_study0/UTC-20210619-074952/c_grid_visualize/8/visualize3d.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/optimum/code/work/20210616-OPT1/c_grid_study0/UTC-20210619-074952/c_grid_visualize/9/visualize3d.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/optimum/slides/slides.pdf</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/optimum/tex/main.pdf</loc>
+  </url>
+  <url>
     <loc>https://numpde.github.io/pay-to-play-wire/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/protein-pharm-bib/</loc>
   </url>
   <url>
     <loc>https://numpde.github.io/safe-codex/</loc>
@@ -1409,5 +1631,23 @@
   </url>
   <url>
     <loc>https://numpde.github.io/secs-repro/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/sta426_deconvo/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/sta426_deconvo/code/sandbox_kd/Deconvolution.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/sta426_deconvo/code/sandbox_ra/20201222-Bisque/b_bisque.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/sta426_deconvo/code/sandbox_ra/20201226-AllDeco/deconvolution.html</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/the-dark-side/</loc>
+  </url>
+  <url>
+    <loc>https://numpde.github.io/unsplashy/</loc>
   </url>
 </urlset>
