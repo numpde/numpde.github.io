@@ -1,4 +1,6 @@
 User-agent: *
 Disallow:
 
+Sitemap: https://numpde.github.io/sitemap.xml
 Sitemap: https://numpde.github.io/dapp32/sitemap.xml
+Sitemap: https://numpde.github.io/kemukle/sitemap.xml
