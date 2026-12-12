@@ -3,22 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>numpde — Research and software projects</title>
-  <meta name="description" content="Research data, chemistry tools, and software projects by numpde, including ChemRxiv data, GRIMACE, Kemukle, and dapp32.">
+  <title>numpde — NMR, chemistry, and software projects</title>
+  <meta name="description" content="NMR analysis, molecular data, and software by numpde: ChemRxiv data, GRIMACE, NMR providers, container tools, and development practices.">
   <link rel="canonical" href="https://numpde.github.io/">
   <style>
     :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
-    body { max-width: 48rem; margin: 0 auto; padding: 2rem 1.25rem; }
+    body { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem; }
     header { margin-bottom: 2.5rem; }
-    nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
     h1 { margin: 1.5rem 0 .5rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; }
-    h2 { margin: 0; font-size: 1.2rem; }
+    h2 { margin: 0 0 1rem; font-size: 1.5rem; line-height: 1.3; }
+    h3 { margin: 0; font-size: 1.15rem; }
     a { color: #185bb5; text-underline-offset: .18em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    section { scroll-margin-top: 1.25rem; }
+    section + section { margin-top: 3rem; }
     ul { padding: 0; list-style: none; }
-    li { padding: 1.25rem 0; border-top: 1px solid #c9cdd2; }
+    li { padding: 1.1rem 0; border-top: 1px solid #c9cdd2; }
     li p { margin: .4rem 0 0; }
-    footer { margin-top: 2rem; font-size: .9rem; }
+    footer { margin-top: 2.5rem; font-size: .9rem; }
     @media (prefers-color-scheme: dark) {
       :root { background: #10161e; color: #e6edf3; }
       a { color: #9ddcc8; }
@@ -28,36 +31,120 @@
 </head>
 <body>
   <header>
-    <nav aria-label="More projects">
+    <nav aria-label="About numpde">
       <a href="https://github.com/numpde">GitHub</a>
+      <a href="/about/">About</a>
       <a href="/numpde/">Explore the project map</a>
     </nav>
     <h1>Projects by numpde</h1>
-    <p>Research data, chemistry tools, and software.</p>
+    <p>NMR analysis, molecular data, and tools for software development and infrastructure.</p>
+    <nav aria-label="Project categories">
+      <a href="#chemistry">Chemistry and NMR</a>
+      <a href="#infrastructure">Software and infrastructure</a>
+      <a href="#development">Development tools and practices</a>
+    </nav>
   </header>
   <main>
-    <ul aria-label="Selected projects">
-      <li>
-        <h2><a href="/chemrxiv-data/">ChemRxiv analytical characterization data</a></h2>
-        <p>Data extracted from ChemRxiv preprints for cheminformatics and NMR-to-structure research.</p>
-      </li>
-      <li>
-        <h2><a href="/grimace-py/">GRIMACE</a></h2>
-        <p>Python and Rust tools for SMILES enumeration, next-token decoding, and molecular sampling.</p>
-      </li>
-      <li>
-        <h2><a href="/kemukle/show.html">Kemukle</a></h2>
-        <p>A SMILES viewer for exploring molecular structures.</p>
-      </li>
-      <li>
-        <h2><a href="/dapp32/">dapp32</a></h2>
-        <p>Documentation for blockchain-defined applications, user interfaces, and workflows.</p>
-      </li>
-      <li>
-        <h2><a href="/best-practices/">Sustainable Software Development Goals</a></h2>
-        <p>Seventeen goals for software people can use, trust, operate, change, and maintain.</p>
-      </li>
-    </ul>
+    <section id="chemistry" aria-labelledby="chemistry-heading">
+      <h2 id="chemistry-heading">Chemistry and NMR</h2>
+      <ul>
+        <li>
+          <h3><a href="https://nmr.dapp32.com/">Molecular debugger</a></h3>
+          <p>Computational NMR analysis and a directory of scientific analysis providers.</p>
+        </li>
+        <li>
+          <h3><a href="/chemrxiv-data/">ChemRxiv data</a></h3>
+          <p>Analytical characterization data from ChemRxiv preprints for cheminformatics and NMR-to-structure research.</p>
+        </li>
+        <li>
+          <h3><a href="/grimace-py/">GRIMACE</a></h3>
+          <p>RDKit-based tools for SMILES enumeration, next-token decoding, and molecular sampling.</p>
+        </li>
+        <li>
+          <h3><a href="/kemukle/show.html">Kemukle</a></h3>
+          <p>View molecular structures from SMILES in interactive 2D and 3D.</p>
+        </li>
+        <li>
+          <h3><a href="/nmrpeak-repro/">NMRPeak</a></h3>
+          <p>Propose molecular structures from a formula and proton or proton/carbon NMR peak lists.</p>
+        </li>
+        <li>
+          <h3><a href="/secs-repro/">SECS</a></h3>
+          <p>Retrieve and refine candidate molecular structures from a formula and proton NMR spectra.</p>
+        </li>
+        <li>
+          <h3><a href="/nmrnet-repro/">NMRNet++</a></h3>
+          <p>Predict per-atom proton and carbon-13 chemical shifts from molecular structures and 3D coordinates.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/moldetr-repro">MolDeTr provider</a></h3>
+          <p>Prepare scientific NMR inputs and run the MolDeTr model through an NMR analysis provider.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/chefnmr2-repro">ChefNMR2 provider</a></h3>
+          <p>Molecular structure inference from a formula and unassigned proton and carbon-13 NMR peaks.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/nmr-provider-tools">NMR provider tools</a></h3>
+          <p>Shared tools for connecting scientific providers to the NMR API, deploying them, and delivering results.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/nmr-input">nmr-input</a></h3>
+          <p>Discover, inspect, decode, and process scientific NMR input formats.</p>
+        </li>
+        <li>
+          <h3><a href="/nmr-to-structure-lite/">NMR-to-structure lite</a></h3>
+          <p>A lightweight repository for training and evaluating NMR-to-SMILES models.</p>
+        </li>
+      </ul>
+    </section>
+    <section id="infrastructure" aria-labelledby="infrastructure-heading">
+      <h2 id="infrastructure-heading">Software and infrastructure</h2>
+      <ul>
+        <li>
+          <h3><a href="/dapp32/">dapp32</a></h3>
+          <p>Documentation for blockchain-defined applications, user interfaces, and workflows.</p>
+          <p><a href="https://app.dapp32.com/">Open the CAM Viewer</a></p>
+        </li>
+        <li>
+          <h3><a href="/pay-to-play-wire/">Pay-to-Play wire profiles</a></h3>
+          <p>Python implementations of signed invoices, vouchers, and acceptances.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/conix">Conix</a></h3>
+          <p>A blockchain indexer that decodes on-chain events and stores observations in PostgreSQL.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/container-tools">Container tools</a></h3>
+          <p>Linux UID/GID mapping tools and probes for local Docker identity.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/wheelhouse">Wheelhouse</a></h3>
+          <p>Lock, acquire, and verify reusable Python wheels for reliable offline installation.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/numpde/auto-cleanup">auto-cleanup</a></h3>
+          <p>Log and package maintenance and explicit Docker retention policies for Linux hosts.</p>
+        </li>
+      </ul>
+    </section>
+    <section id="development" aria-labelledby="development-heading">
+      <h2 id="development-heading">Development tools and practices</h2>
+      <ul>
+        <li>
+          <h3><a href="/llm-systemd-benchmarks/">Local model speed</a></h3>
+          <p>Published coding-speed measurements and measurement methods for local language models.</p>
+        </li>
+        <li>
+          <h3><a href="/safe-codex/">safe-codex</a></h3>
+          <p>Run Codex in disposable Podman or Docker containers with explicit host mounts and network controls.</p>
+        </li>
+        <li>
+          <h3><a href="/best-practices/">Sustainable Software Development Goals</a></h3>
+          <p>Seventeen goals for software people can use, trust, operate, change, and maintain.</p>
+        </li>
+      </ul>
+    </section>
   </main>
   <footer><a href="/sitemap.xml">Sitemap</a></footer>
 </body>
